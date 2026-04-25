@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Aurum Hotel & Residences</title>
+<link rel="stylesheet" href="style.css"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="#home" class="logo">AURUM <span>Hotel & Residences</span></a>
+  <ul class="nav-links">
+    <li><a href="#suites">Suites</a></li>
+    <li><a href="#dining">Dining</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><button class="nav-btn" onclick="scrollTo('contact')">Reserve</button></li>
+  </ul>
+  <button class="hamburger" id="hamburger" onclick="toggleMenu()">&#9776;</button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#suites" onclick="closeMenu()">Suites</a>
+  <a href="#dining" onclick="closeMenu()">Dining</a>
+  <a href="#about" onclick="closeMenu()">About</a>
+  <a href="#contact" onclick="closeMenu()">Contact</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-ring"></div>
+  <div class="hero-ring2"></div>
+  <div class="hero-content">
+    <span class="eyebrow animate">Est. 1924 · Geneva, Switzerland</span>
+    <div class="divider animate-delay1"></div>
+    <h1 class="animate-delay1">Where Luxury <em>Becomes Legend</em></h1>
+    <p class="hero-sub animate-delay2">An intimate collection of suites and residences crafted for those who demand the extraordinary. Every detail, an act of devotion.</p>
+    <div class="hero-btns animate-delay3">
+      <button class="btn-primary" onclick="document.getElementById('suites').scrollIntoView({behavior:'smooth'})">Reserve a Suite</button>
+      <button class="btn-outline" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">Explore the Property</button>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- SUITES -->
+<section class="suites-section" id="suites">
+  <div class="section-inner">
+    <div class="section-head">
+      <span class="sec-eyebrow">Accommodations</span>
+      <h2>Suites Crafted for <em>The Discerning Guest</em></h2>
+    </div>
+    <div class="suites-grid">
+      <div class="suite-card">
+        <div class="card-top-line"></div>
+        <div class="suite-meta">120 m² <span>·</span> Lake View</div>
+        <h3>The Grand Suite</h3>
+        <p class="suite-desc">A symphony of handpicked antiques, bespoke furnishings, and panoramic lake views. The pinnacle of our collection.</p>
+        <ul class="feat-list">
+          <li><span class="dot"></span>Private butler</li>
+          <li><span class="dot"></span>Marble bath</li>
+          <li><span class="dot"></span>Grand piano</li>
+          <li><span class="dot"></span>Private terrace</li>
+        </ul>
+        <div class="suite-price">From €1,850 <small>/ night</small></div>
+      </div>
+      <div class="suite-card">
+        <div class="card-top-line"></div>
+        <div class="suite-meta">85 m² <span>·</span> Garden View</div>
+        <h3>Deluxe Residence</h3>
+        <p class="suite-desc">Refined living spaces with curated artwork, a private dining alcove, and bespoke amenities tailored to your preferences.</p>
+        <ul class="feat-list">
+          <li><span class="dot"></span>Fireplace</li>
+          <li><span class="dot"></span>Walk-in dressing</li>
+          <li><span class="dot"></span>Soaking tub</li>
+          <li><span class="dot"></span>Kitchenette</li>
+        </ul>
+        <div class="suite-price">From €1,200 <small>/ night</small></div>
+      </div>
+      <div class="suite-card">
+        <div class="card-top-line"></div>
+        <div class="suite-meta">55 m² <span>·</span> City View</div>
+        <h3>Junior Suite</h3>
+        <p class="suite-desc">An elegant retreat featuring hand-embroidered linens, age-old craftsmanship, and serene ambiance for discerning guests.</p>
+        <ul class="feat-list">
+          <li><span class="dot"></span>King bed</li>
+          <li><span class="dot"></span>Rainforest shower</li>
+          <li><span class="dot"></span>Writing desk</li>
+          <li><span class="dot"></span>Minibar</li>
+        </ul>
+        <div class="suite-price">From €680 <small>/ night</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DINING -->
+<section class="dining-section" id="dining">
+  <div class="section-inner">
+    <div class="dining-grid">
+      <div class="dining-left">
+        <span class="sec-eyebrow">Restaurant & Bar</span>
+        <h2>A Culinary <em>Journey Awaits</em></h2>
+        <p class="body-text">Our Michelin-starred restaurant, Le Jardin d'Or, invites guests on a sensory journey through the finest European cuisine. Chef Antoine Marchand curates each seasonal menu with reverence for tradition and a quiet spirit of innovation.</p>
+        <div class="stats">
+          <div class="stat"><strong>3</strong><span>Michelin Stars</span></div>
+          <div class="stat"><strong>12</strong><span>Years of Excellence</span></div>
+          <div class="stat"><strong>45</strong><span>Wine Cellar Labels</span></div>
+        </div>
+        <button class="btn-outline" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Reserve a Table</button>
+      </div>
+      <div class="dining-right">
+        <div class="menu-card">
+          <div class="corner-accent"></div>
+          <div class="sec-eyebrow" style="margin-bottom:1.75rem">Signature Menu</div>
+          <div class="menu-item">
+            <div><div class="menu-name">Foie Gras Terrine</div><div class="menu-desc">Sauternes gelée, brioche, micro herbs</div></div>
+            <div class="menu-price">€42</div>
+          </div>
+          <div class="menu-item">
+            <div><div class="menu-name">Turbot en Croûte</div><div class="menu-desc">Champagne beurre blanc, caviar, fennel</div></div>
+            <div class="menu-price">€68</div>
+          </div>
+          <div class="menu-item">
+            <div><div class="menu-name">Wagyu Tenderloin</div><div class="menu-desc">Truffle jus, bone marrow, seasonal roots</div></div>
+            <div class="menu-price">€95</div>
+          </div>
+          <div class="menu-item last">
+            <div><div class="menu-name">Grand Dessert</div><div class="menu-desc">Chef's selection of petit fours & mignardises</div></div>
+            <div class="menu-price">€28</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-section" id="about">
+  <div class="section-inner">
+    <div class="about-top">
+      <div>
+        <span class="sec-eyebrow">Our Story</span>
+        <h2>A Century of <em>Quiet Distinction</em></h2>
+      </div>
+      <div>
+        <p class="body-text">Founded in 1924 on the shores of Lake Geneva, Aurum was conceived not as a hotel but as a private home — one that would welcome the world's most discerning guests with the warmth of family and the refinement of royalty. One hundred years on, that founding philosophy remains unchanged.</p>
+      </div>
+    </div>
+    <div class="values">
+      <div class="value"><h4>Discretion</h4><p>Every guest's privacy is sacred. Our staff are trained in the art of invisible presence.</p></div>
+      <div class="value"><h4>Craftsmanship</h4><p>From hand-stitched linens to custom millwork — nothing is left to chance.</p></div>
+      <div class="value"><h4>Continuity</h4><p>Many of our staff have served for decades. Familiarity is its own luxury.</p></div>
+      <div class="value"><h4>Provenance</h4><p>Every object, ingredient, and material is chosen for its story and its quality.</p></div>
+    </div>
+    <div class="team-label">The People Behind the Experience</div>
+    <div class="team-grid">
+      <div class="team-card">
+        <div class="avatar">IF</div>
+        <div class="member-name">Isabelle Fontaine</div>
+        <div class="member-role">General Manager</div>
+        <div class="member-bio">Two decades shaping luxury hospitality across Paris, Vienna, and Geneva.</div>
+      </div>
+      <div class="team-card">
+        <div class="avatar">AM</div>
+        <div class="member-name">Antoine Marchand</div>
+        <div class="member-role">Executive Chef</div>
+        <div class="member-bio">Three Michelin stars. A philosophy rooted in seasonality and quiet perfection.</div>
+      </div>
+      <div class="team-card">
+        <div class="avatar">CV</div>
+        <div class="member-name">Clara Voss</div>
+        <div class="member-role">Head of Concierge</div>
+        <div class="member-bio">Architect of unforgettable experiences for guests from every corner of the world.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="section-inner">
+    <div class="contact-grid">
+      <div class="contact-left">
+        <span class="sec-eyebrow">Get in Touch</span>
+        <h2>Begin Your <em>Stay with Us</em></h2>
+        <p class="body-text">Our reservations team is available around the clock to assist you in crafting a stay that exceeds every expectation.</p>
+        <ul class="info-list">
+          <li><span class="info-label">Address</span><span class="info-val">14 Quai du Mont-Blanc<br>Geneva, Switzerland 1201</span></li>
+          <li><span class="info-label">Telephone</span><span class="info-val">+41 22 000 0000</span></li>
+          <li><span class="info-label">Email</span><span class="info-val">reservations@aurum-hotel.com</span></li>
+          <li><span class="info-label">Hours</span><span class="info-val">Reception open 24 hours</span></li>
+        </ul>
+      </div>
+      <div class="contact-right">
+        <div id="form-wrap">
+          <div class="form">
+            <div class="form-row">
+              <div class="field"><label>Full Name</label><input type="text" id="f-name" placeholder="Your full name"/></div>
+              <div class="field"><label>Email Address</label><input type="email" id="f-email" placeholder="your@email.com"/></div>
+            </div>
+            <div class="form-row">
+              <div class="field"><label>Arrival Date</label><input type="date" id="f-date"/></div>
+              <div class="field"><label>Number of Nights</label><input type="number" id="f-nights" placeholder="3" min="1"/></div>
+            </div>
+            <div class="field"><label>Special Requests</label><textarea id="f-msg" placeholder="Any preferences or special occasions..."></textarea></div>
+            <button class="btn-primary" onclick="submitForm()">Send Enquiry</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+  <div class="section-inner">
+    <div class="footer-top">
+      <div>
+        <span class="footer-logo">AURUM</span>
+        <p class="footer-tag">A century of quiet distinction on the shores of Lake Geneva. Where luxury becomes legend.</p>
+      </div>
+      <div>
+        <div class="col-title">Hotel</div>
+        <ul class="col-links"><li>Suites & Rooms</li><li>Dining</li><li>Spa & Wellness</li><li>Events</li></ul>
+      </div>
+      <div>
+        <div class="col-title">Services</div>
+        <ul class="col-links"><li>Concierge</li><li>Airport Transfer</li><li>Private Dining</li><li>Butler Service</li></ul>
+      </div>
+      <div>
+        <div class="col-title">Company</div>
+        <ul class="col-links"><li>About Us</li><li>Careers</li><li>Press</li><li>Contact</li></ul>
+      </div>
+    </div>
+    <p style="text-align:center; font-size:0.6rem; color:rgba(245,240,232,0.2); padding: 0.75rem 0;">
+  This is a fictional concept project for portfolio demonstration purposes only.
+</p>
+    <div class="footer-bottom">
+      <span class="copy">© 2024 Aurum Hotel & Residences. All rights reserved.</span>
+      <span class="awards">★ Forbes Five-Star · ★ Leading Hotels of the World</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
